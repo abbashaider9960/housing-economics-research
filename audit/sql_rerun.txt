@@ -1,0 +1,35 @@
+Database created successfully!
+
+Database Summary:
+   total_records  total_authorities
+0           9222                318
+
+Cardiff Housing Affordability:
+local_authority_name  year  house_price  annual_earnings  affordability_ratio
+             Cardiff  2025       266000          38225.0                 6.96
+
+10 Least Affordable Local Authorities:
+  local_authority_name  house_price  annual_earnings  affordability_ratio
+Kensington and Chelsea      1150000          45600.0                25.22
+  Richmond upon Thames       720000          41037.0                17.55
+           Westminster       865000          53923.0                16.04
+             Elmbridge       650000          41309.0                15.74
+             St Albans       630000          41967.0                15.01
+                Barnet       569062          38294.0                14.86
+            Wandsworth       632501          43035.0                14.70
+                 Brent       555000          38311.0                14.49
+                Camden       770000          53577.0                14.37
+        Waltham Forest       538010          37503.0                14.35
+
+10 Most Affordable Local Authorities:
+       local_authority_name  house_price  annual_earnings  affordability_ratio
+                   Hyndburn       135000          33089.0                 4.08
+Kingston upon Hull, City of       140000          33946.0                 4.12
+                 Cumberland       177500          42808.0                 4.15
+                  Blackpool       136000          32553.0                 4.18
+                    Burnley       130000          31087.0                 4.18
+              County Durham       143000          32945.0                 4.34
+              Blaenau Gwent       140000          32294.0                 4.34
+          Neath Port Talbot       164998          37417.0                 4.41
+             Stoke-on-Trent       154250          34744.0                 4.44
+              Middlesbrough       153500          34000.0                 4.51

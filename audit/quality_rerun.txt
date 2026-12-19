@@ -1,0 +1,68 @@
+Duplicate Observations: 0
+
+Missing Value Percentage:
+region_code             0.00
+region_name             0.00
+local_authority_code    0.00
+local_authority_name    0.00
+year                    0.00
+house_price             0.00
+annual_earnings         1.84
+affordability_ratio     1.84
+dtype: float64
+
+Zero or Negative Values:
+house_price            0
+annual_earnings        0
+affordability_ratio    0
+dtype: int64
+
+Maximum Ratio Difference:
+0.005000000000000782
+
+Differences Greater Than 0.01:
+0
+
+Missing Earnings by Year:
+year
+1997    29
+1998    23
+1999    24
+2000    24
+2001    24
+2002    24
+2003     2
+2004     1
+2005     1
+2006     1
+2007     1
+2008     1
+2009     0
+2010     1
+2011     1
+2012     1
+2013     1
+2014     1
+2015     1
+2016     1
+2017     1
+2018     1
+2019     0
+2020     1
+2021     1
+2022     1
+2023     1
+2024     1
+2025     1
+Name: annual_earnings, dtype: int64
+
+Descriptive Statistics:
+       house_price  annual_earnings  affordability_ratio
+count      9222.00          9052.00              9052.00
+mean     199396.64         25649.00                 7.38
+std      128916.61          6633.19                 3.23
+min       30000.00         11166.00                 1.66
+25%      119000.00         20873.50                 5.23
+50%      170000.00         24991.00                 6.85
+75%      249950.00         29603.50                 9.02
+max     1450000.00         68663.00                43.97
